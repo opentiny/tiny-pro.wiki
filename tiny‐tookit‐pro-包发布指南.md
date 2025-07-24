@@ -5,12 +5,12 @@
 根目录下执行：
 
 ```
-npm i
-npm run build
+pnpm i
+pnpm build
 
 npm whoami 看下当前用户是否正确
 
-npm publish --tag=alpha --access=public
+npm publish --tag=alpha
 ```
 
 https://www.npmjs.com/package/@opentiny/tiny-toolkit-pro?activeTab=versions
@@ -39,10 +39,10 @@ tiny init pro
 修改版本号 `1.2.0`
 
 ```
-npm i
-npm run build
+pnpm i
+pnpm build
 
-npm publish --access=public
+npm publish
 ```
 
 验证：
