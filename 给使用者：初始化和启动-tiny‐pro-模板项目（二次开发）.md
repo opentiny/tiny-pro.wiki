@@ -6,6 +6,10 @@ tiny init pro
 
 - 名称名称：demo-tiny-pro
 - 数据库名称：demo_tiny_pro
+- MYSQL 登录用户名：root
+- MySQL 登录密码：root
+
+其他都是默认即可。
 
 ## 安装和启动 MySQL / Redis
 
