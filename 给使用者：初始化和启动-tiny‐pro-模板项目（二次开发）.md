@@ -22,7 +22,7 @@ MySQL 启动之后需要创建一个空的 demo_tiny_pro 数据库。
 ## 启动后端
 
 ```shell
-cd demo-tiny-pro/nestjs
+cd demo-tiny-pro/nestJs
 pnpm i
 pnpm start
 ```
