@@ -15,7 +15,9 @@ git clone https://github.com/opentiny/tiny-pro.git
 
 TinyPro 是一个包含前后端的完整后台管理项目模板，后端依赖 MySQL / Redis 数据库，需要先启动。
 
-参考以下文章：https://juejin.cn/post/7488905111479451688
+参考以下文章：[https://juejin.cn/post/7488905111479451688](https://juejin.cn/post/7488905111479451688)
+
+MySQL 启动之后需要创建一个空的 demo_tiny_pro 数据库。
 
 ## 安装依赖
 
