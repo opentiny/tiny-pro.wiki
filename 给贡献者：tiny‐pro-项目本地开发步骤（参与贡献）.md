@@ -44,3 +44,18 @@ pnpm -F tiny-pro-vue start
 访问：[http://localhost:3031](http://localhost:3031)
 
 可以开始开发和调试啦！
+
+## 注意事项
+
+默认情况下启动的 TinyPro 项目，只有只读权限，没有写权限，如果需要写权限，编辑菜单等内容，需要注释掉以下代码：
+
+tiny-pro/template/nestJs/src/app.module.ts
+
+```diff
+providers: [
+-  {
+-    provide: APP_GUARD,
+-    useClass: RejectRequestGuard,
+-  }
+]
+```
