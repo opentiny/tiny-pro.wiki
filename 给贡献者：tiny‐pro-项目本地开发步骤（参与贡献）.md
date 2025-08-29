@@ -29,6 +29,8 @@ pnpm i
 
 **启动后端**
 
+复制 `tiny-pro/template/nestJs/.env.example`，命名为：`.env`。
+
 ```
 pnpm -F tiny-pro-nestjs start
 ```
