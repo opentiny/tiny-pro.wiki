@@ -32,13 +32,13 @@ pnpm i
 复制 `tiny-pro/template/nestJs/.env.example`，命名为：`.env`。
 
 ```
-pnpm -F tiny-pro-nestjs start
+pnpm dev:backend
 ```
 
 **启动前端**
 
 ```
-pnpm -F tiny-pro-vue start
+pnpm dev
 ```
 
 访问：[http://localhost:3031](http://localhost:3031)
