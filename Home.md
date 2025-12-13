@@ -9,3 +9,5 @@
 ## 给维护者
 
 - [给维护者：tiny‐tookit‐pro 包发布指南](https://github.com/opentiny/tiny-pro/wiki/%E7%BB%99%E7%BB%B4%E6%8A%A4%E8%80%85%EF%BC%9Atiny%E2%80%90tookit%E2%80%90pro-%E5%8C%85%E5%8F%91%E5%B8%83%E6%8C%87%E5%8D%97)
+- [TinyPro 后端部署指南](https://github.com/opentiny/tiny-pro/wiki/TinyPro-%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97)
+- [TinyEngine 后端部署指南](https://github.com/opentiny/tiny-pro/wiki/TinyEngine-%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97)
