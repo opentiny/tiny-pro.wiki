@@ -5,3 +5,11 @@
 ```
 ERROR [ExceptionsHandler] structuredClone is not defined
 ```
+
+## 登录失败，登录接口报错：Invalid setExpirationTime input
+
+原因是环境变量未配置
+
+```
+ERROR [ExceptionsHandler] Invalid setExpirationTime input
+```
