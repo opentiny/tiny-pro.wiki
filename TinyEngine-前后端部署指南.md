@@ -4,4 +4,14 @@
 
 ## TinyEngine 前端部署
 
+[https://ai.opentiny.design/designer/?type=app&id=1&tenant=1&pageid=1](https://ai.opentiny.design/designer/?type=app&id=1&tenant=1&pageid=1)
+
+```
+https://ai.opentiny.design/api/auth/api-token
+=>
+https://opentiny.design/tiny-pro-vue/api/auth/api-token
+```
+
 ## TinyEngine 后端部署
+
+使用 Mock 方式，不部署后端。
