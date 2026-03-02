@@ -2,30 +2,30 @@
 
 创建菜单主流程：创建词条 `=>` 创建菜单 `=>` 绑定目录
 
-🛠️：已定义 MCP 工具，支持被 AI 使用
+✅️：已定义 MCP 工具，支持被 AI 使用
 
 ## 系统管理
 
 - 菜单管理（`menu/allMenu`）：
-  - 🛠️创建菜单 `add-menu`
+  - ✅️创建菜单 `add-menu`
   - ❌修改菜单
   - ❌删除菜单
 - 权限管理（`permission/allPermission`）：
-  - 🛠️添加权限 `add-permission`
+  - ✅️添加权限 `add-permission`
   - ❌编辑权限
   - ❌删除权限
 - 角色管理（`role/allRole`）：
-  - 🛠️添加角色 `add-role`
+  - ✅️添加角色 `add-role`
   - ❌编辑角色（名称、权限）
   - ❌删除角色
-  - 🛠️绑定目录 bind-menu-for-role
+  - ✅️绑定目录 bind-menu-for-role
 - 用户管理（`userManager/allInfo`）：
-  - 🛠️添加用户 `add-user`
+  - ✅️添加用户 `add-user`
   - ❌编辑用户
   - ❌修改密码
   - ❌删除用户（包含批量删除用户）
 - 国际化词条管理（`locale`）：
-  - 🛠️添加词条 `add-i18n-entry`
+  - ✅️添加词条 `add-i18n-entry`
   - ❌删除词条（包含批量删除词条）
 
 ## 表单页
