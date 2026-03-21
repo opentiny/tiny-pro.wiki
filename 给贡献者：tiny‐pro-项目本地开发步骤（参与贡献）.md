@@ -60,6 +60,13 @@ providers: [
 ]
 ```
 
+配置 `nestJs/.env` 环境变量即可，不需要注释代码了。
+
+```yaml
+# 是否启用演示模式
+PREVIEW_MODE=false
+```
+
 有时需要删除数据库，重新初始化数据库，这时经常会出现无法登录的情况，需要执行 Redis 的 `flushdb` 命令。
 
 先执行 `redis-cli` 进入 Redis 命令终端，然后执行 `flushdb` 刷新 Redis 数据库。
